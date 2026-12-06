@@ -172,12 +172,13 @@
             }
 
             .badge-icon svg {
-                width: 18px;
-                height: 18px;
+                width: 28px;
+                height: 28px;
             }
 
             .badge-icon.shortcuts {
-                background: linear-gradient(135deg, #f55b6a, #fc3d57);
+                background: linear-gradient(180deg, #3a3c57, #1a1b2d);
+                box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
             }
 
             .badge-icon.apple-cal {
@@ -185,7 +186,7 @@
             }
 
             .badge-icon.google-cal {
-                background: #fff;
+                overflow: hidden;
             }
 
             .badge-text {
@@ -348,24 +349,51 @@
                         target="_blank"
                     >
                         <div class="badge-icon shortcuts">
-                            <svg viewBox="0 0 24 24" fill="white">
-                                <rect x="3" y="3" width="8" height="8" rx="2" />
-                                <rect
-                                    x="8"
-                                    y="8"
-                                    width="8"
-                                    height="8"
-                                    rx="2"
-                                    fill-opacity="0.8"
+                            <svg viewBox="0 0 28 28" aria-hidden="true">
+                                <defs>
+                                    <linearGradient
+                                        id="sc-top"
+                                        x1="0"
+                                        y1="1"
+                                        x2="1"
+                                        y2="0"
+                                    >
+                                        <stop
+                                            offset="0.2"
+                                            stop-color="#ef3b7c"
+                                        />
+                                        <stop
+                                            offset="0.8"
+                                            stop-color="#ff7350"
+                                        />
+                                    </linearGradient>
+                                    <linearGradient
+                                        id="sc-bottom"
+                                        x1="0"
+                                        y1="0"
+                                        x2="1"
+                                        y2="1"
+                                    >
+                                        <stop
+                                            offset="0.2"
+                                            stop-color="#5458f0"
+                                        />
+                                        <stop
+                                            offset="0.8"
+                                            stop-color="#2ddbcf"
+                                        />
+                                    </linearGradient>
+                                </defs>
+                                <path
+                                    id="sc-lower"
+                                    fill="url(#sc-bottom)"
+                                    d="M7.47 14.64 L10.63 12.76 Q14 10.75 17.37 12.76 L20.53 14.64 Q23.9 16.65 20.53 18.66 L17.37 20.54 Q14 22.55 10.63 20.54 L7.47 18.66 Q4.1 16.65 7.47 14.64Z"
                                 />
-                                <rect
-                                    x="13"
-                                    y="13"
-                                    width="8"
-                                    height="8"
-                                    rx="2"
-                                    fill-opacity="0.6"
+                                <path
+                                    fill="url(#sc-top)"
+                                    d="M7.47 9.34 L10.63 7.46 Q14 5.45 17.37 7.46 L20.53 9.34 Q23.9 11.35 20.53 13.36 L17.37 15.24 Q14 17.25 10.63 15.24 L7.47 13.36 Q4.1 11.35 7.47 9.34Z"
                                 />
+                                <use href="#sc-lower" opacity="0.3" />
                             </svg>
                         </div>
                         <span class="badge-text">
@@ -375,35 +403,27 @@
                     </a>
                     <a id="apple-cal" href="#" class="badge">
                         <div class="badge-icon apple-cal">
-                            <svg viewBox="0 0 24 24">
-                                <rect
-                                    x="3"
-                                    y="5"
-                                    width="18"
-                                    height="16"
-                                    rx="2"
-                                    fill="#fff"
-                                    stroke="#e53935"
-                                    stroke-width="0"
-                                />
-                                <rect
-                                    x="3"
-                                    y="5"
-                                    width="18"
-                                    height="5"
-                                    rx="2"
-                                    fill="#e53935"
-                                />
+                            <svg viewBox="0 0 28 28" aria-hidden="true">
                                 <text
-                                    x="12"
-                                    y="18"
+                                    x="14"
+                                    y="9"
                                     text-anchor="middle"
-                                    font-size="9"
-                                    font-weight="600"
-                                    fill="#1a1a1a"
-                                    font-family="system-ui"
+                                    font-size="6.5"
+                                    font-weight="700"
+                                    letter-spacing="0.3"
+                                    fill="#ff3b30"
                                 >
-                                    28
+                                    JUL
+                                </text>
+                                <text
+                                    x="14"
+                                    y="23.5"
+                                    text-anchor="middle"
+                                    font-size="16"
+                                    font-weight="400"
+                                    fill="#1c1c1e"
+                                >
+                                    17
                                 </text>
                             </svg>
                         </div>
@@ -414,44 +434,62 @@
                     </a>
                     <a id="google-cal" href="#" class="badge">
                         <div class="badge-icon google-cal">
-                            <svg viewBox="0 0 24 24">
-                                <rect
-                                    x="3"
-                                    y="5"
-                                    width="18"
-                                    height="16"
-                                    rx="2"
-                                    fill="#fff"
-                                />
-                                <rect
-                                    x="3"
-                                    y="5"
-                                    width="18"
-                                    height="5"
-                                    fill="#4285f4"
-                                    rx="2"
-                                />
-                                <rect
-                                    x="6"
-                                    y="12"
-                                    width="3"
-                                    height="3"
-                                    fill="#34a853"
-                                />
-                                <rect
-                                    x="10.5"
-                                    y="12"
-                                    width="3"
-                                    height="3"
-                                    fill="#fbbc04"
-                                />
-                                <rect
-                                    x="15"
-                                    y="12"
-                                    width="3"
-                                    height="3"
+                            <svg viewBox="0 0 28 28" aria-hidden="true">
+                                <path
                                     fill="#ea4335"
+                                    d="M20 20h8v1l-7 7h-1z"
                                 />
+                                <g shape-rendering="crispEdges">
+                                    <path
+                                        fill="#4285f4"
+                                        d="M0 0h21v7H7v14H0z"
+                                    />
+                                    <rect
+                                        x="21"
+                                        y="0"
+                                        width="7"
+                                        height="7"
+                                        fill="#1967d2"
+                                    />
+                                    <rect
+                                        x="21"
+                                        y="7"
+                                        width="7"
+                                        height="14"
+                                        fill="#fbbc04"
+                                    />
+                                    <rect
+                                        x="7"
+                                        y="21"
+                                        width="14"
+                                        height="7"
+                                        fill="#34a853"
+                                    />
+                                    <rect
+                                        x="0"
+                                        y="21"
+                                        width="7"
+                                        height="7"
+                                        fill="#188038"
+                                    />
+                                    <rect
+                                        x="7"
+                                        y="7"
+                                        width="14"
+                                        height="14"
+                                        fill="#fff"
+                                    />
+                                </g>
+                                <text
+                                    x="14"
+                                    y="17.4"
+                                    text-anchor="middle"
+                                    font-size="9.5"
+                                    font-weight="600"
+                                    fill="#1a73e8"
+                                >
+                                    31
+                                </text>
                             </svg>
                         </div>
                         <span class="badge-text">
